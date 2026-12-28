@@ -1,0 +1,3 @@
+#!/bin/zsh
+# re-render the preview frames of the named shots: prev2.sh "ad_mine m2 3" ...
+cd ${0:h}; for j in "$@"; do a=(${=j}); rm -f prev/$a[2]/f_*.png; app/Blender.app/Contents/MacOS/Blender -b --factory-startup -P ad_run.py -- $a[1] $a[2] every$a[3] spp8 800x336 >> prev/log.txt 2>&1; echo "$a[2] $(ls prev/$a[2] | wc -l)"; done; echo PREV2DONE

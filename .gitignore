@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+/work/frames*/
+/work/dl/
+/work/assets/
+/work/app/
+/work/venv*/
+*.mp4
+*.flac

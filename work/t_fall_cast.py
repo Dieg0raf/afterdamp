@@ -1,0 +1,3 @@
+cast=people(n,[('Male_Adult_20','m_run_neutral_01',(6.35,29.6,.02),-98,.30,dict(fn=chain(skid(.95,.30),topple(.93,1.15,90,spin=14,knees=60,arms=26,cf=1.3,ez=1.12),lie_flat(1.62,.44),sprawl(1.50,.55,L=(4,-6),R=(-38,66),arm=(46,-70),roll=-15),lie_flat(1.55,.50,z=dict(UpperArm=-.22,Forearm=-.16,Hand=-.05,Thigh=-.17,Calf=-.12,LThigh=-.27,LCalf=-.16,LUpperArm=-.34,LForearm=-.24),spine=-.05)),tint=(.35,.35,.35))),
+ ('Female_Adult_07','f_run_fast_01',(5.3,31.3,.02),-101,.35,dict(fn=duck(14),tint=(.3,.3,.3))),
+ ('Male_Adult_12','m_run_fast_01',(.35,44.,.02),176,.2,dict(fn=duck(12),tint=(.3,.3,.3)))]); ground_fix(*cast[0],n,.02,sink=(.045,41,49))

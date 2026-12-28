@@ -1,0 +1,3 @@
+#!/bin/zsh
+# source frames for the video model: ai_src.sh "ad_syc2 k4 20-68 spp10 1280x536" ...
+cd ${0:h}; for j in "$@"; do a=(${=j}); t0=$SECONDS; app/Blender.app/Contents/MacOS/Blender -b --factory-startup -P ad_run.py -- $a[1] $a[2] range$a[3] ${a[4]:-spp10} ${a[5]:-1280x536} ${a[6]} >> logs/ai_src.txt 2>&1; echo "$a[2] $(ls ai/src/$a[2] | wc -l) $((SECONDS-t0)) s"; done; echo AISRCDONE

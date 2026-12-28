@@ -1,0 +1,3 @@
+#!/bin/zsh
+# quick test frames for several shots in one go: pv.sh "file shot look f f" ...
+cd ${0:h}; for j in "$@"; do a=(${=j}); ./st.sh $a[1] $a[2] $a[3] ${a[4,-1]} spp10 960x402 2>&1 | grep -vE "NOTE (grass|ground)"; done
